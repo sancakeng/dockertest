@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docker Master | Eğitim Platformu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo" id="nav-logo">
+                <span class="logo-icon">🐳</span>
+                <span class="logo-text">Docker Master</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" data-section="home" class="nav-link active">Ana Sayfa</a></li>
+                <li><a href="#" data-section="learn" class="nav-link">Docker Temelleri</a></li>
+                <li><a href="#" data-section="compose-learn" class="nav-link">Compose Rehberi</a></li>
+                <li><a href="#" data-section="test" class="nav-link">Genel Test</a></li>
+                <li><a href="#" data-section="compose-test" class="nav-link">Compose Testi</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="app-content">
+        <!-- Sections will be rendered here dynamically -->
+        <section id="home" class="app-section active">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1>Docker ve Compose Dünyasına Hoş Geldiniz!</h1>
+                    <p>Modern yazılım geliştirmenin temeli olan konteyner teknolojilerini eğlenceli bir şekilde öğrenin, test edin ve kendinizi geliştirin.</p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary" id="start-learning-btn">Hemen Öğren</button>
+                        <button class="btn btn-secondary" id="start-test-btn">Teste Başla</button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="floating-icons">
+                        <span class="float-icon icon-1">🏗️</span>
+                        <span class="float-icon icon-2">📦</span>
+                        <span class="float-icon icon-3">⚙️</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="stats-overview">
+                <div class="stat-card">
+                    <span class="stat-value" id="stat-learned">0</span>
+                    <span class="stat-label">Öğrenilen Konu</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value" id="stat-score">0</span>
+                    <span class="stat-label">Toplam Puan</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="learn" class="app-section">
+            <div class="section-header">
+                <h2>📚 Docker Temel Bilgileri</h2>
+                <p>Konteyner dünyasının giriş seviyesi kavramlarını keşfedin.</p>
+            </div>
+            <div class="topics-grid" id="topics-container">
+                <!-- Topics rendered here -->
+            </div>
+        </section>
+
+        <section id="compose-learn" class="app-section">
+            <div class="section-header">
+                <h2>🏗️ Docker Compose Detayları</h2>
+                <p>Orkestrasyonun ve servis yönetiminin inceliklerini öğrenin.</p>
+            </div>
+            <div class="topics-grid" id="compose-topics-container">
+                <!-- Compose Topics rendered here -->
+            </div>
+        </section>
+
+        <section id="test" class="app-section">
+            <div id="quiz-container">
+                <!-- Quiz rendered here -->
+            </div>
+        </section>
+
+        <section id="compose-test" class="app-section">
+            <div id="compose-quiz-container">
+                <!-- Compose Quiz rendered here -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Docker Master Eğitim Uygulaması. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
